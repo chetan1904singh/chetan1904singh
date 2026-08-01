@@ -3,7 +3,7 @@
 
 - 📫 How to reach me **chetan1904singh@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1o8ezf1VJoKahsT4ttf2JcMwO0XtRnF-J/view?usp=sharing](https://drive.google.com/file/d/1o8ezf1VJoKahsT4ttf2JcMwO0XtRnF-J/view?usp=sharing)
+- 📄 Resume [https://drive.google.com/file/d/1o8ezf1VJoKahsT4ttf2JcMwO0XtRnF-J/view?usp=sharing](https://drive.google.com/file/d/1o8ezf1VJoKahsT4ttf2JcMwO0XtRnF-J/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
